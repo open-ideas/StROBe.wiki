@@ -44,11 +44,11 @@ class Household(object):
         self.name = name
         self.composition = composition
         self.cluster = self.__allocate__(composition)
-        self.occ_dict = {"home":1, "sleeping":2, "absent":3}
-        self.wknd = [#]
-        self.occ = dict()
+        // defining also:
+        self.__occdict__ = {"home":1, "sleeping":2, "absent":3}
+        self.__wknd__ = [#]
 ```
 
-Instantiation of the Household class includes declaration of the object attributes `self.name` equal to the given name, `self.composition` equal to the given composition and `self.name` internally assigning the household members to certain clusters.
+Instantiation of the Household class includes declaration of the object attributes `self.name` equal to the given name, `self.composition` equal to the given composition and `self.cluster` internally assigning the household members to certain clusters.
 
 
