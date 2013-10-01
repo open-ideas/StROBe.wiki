@@ -42,14 +42,13 @@ A Household class is defined grouping the basic information on household composi
 class Household(object):
     __init__(self, name, composition, **kwargs):
         self.name = name
-        self.composition = composition // if not ["random"]
-        self.cluster = self.__allocate__(self.composition)
+        self.composition = composition
+        self.cluster = self.__allocate__(composition)
         self.occ_dict = {"home":1, "sleeping":2, "absent":3}
-        self.wknd
+        self.wknd = [#]
         self.occ = dict()
 ```
 
-
-
+Instantiation of the Household class includes declaration of the object attributes `self.name` equal to the given name, `self.composition` equal to the given composition and `self.name` internally assigning the household members to certain clusters.
 
 
