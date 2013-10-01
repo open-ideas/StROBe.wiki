@@ -33,3 +33,23 @@ def rand( ):
     /* Short definition to return a random variable. */
     return random.random()
 ```
+
+### Household class
+
+A Household class is defined grouping the basic information on household composition.
+
+```
+class Household(object):
+    __init__(self, name, composition, **kwargs):
+        self.name = name
+        self.composition = composition // if not ["random"]
+        self.cluster = self.__allocate__(self.composition)
+        self.occ_dict = {"home":1, "sleeping":2, "absent":3}
+        self.wknd
+        self.occ = dict()
+```
+
+
+
+
+
