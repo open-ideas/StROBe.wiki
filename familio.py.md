@@ -1,6 +1,6 @@
-### Household class
+***
 
-A Household class is defined grouping the basic information on household composition.
+A **Household Class** is defined grouping the basic information on household composition.
 
 ```
 class Household(object):
