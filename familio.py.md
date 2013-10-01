@@ -15,4 +15,15 @@ class Household(object):
 
 Instantiation of the Household class includes declaration of the object attributes `self.name` equal to the given name, `self.composition` equal to the given composition and `self.cluster` internally assigning the household members to certain clusters.
 
+Two internal functions are declared for the Household class:
+
+```
+    def __random__(self):
+        return composition, appliances
+```
+```
+    def __allocate__(self, composition)
+        return clusters
+```
+which allow the definition of a random Household object if `["random"]` is given as composition, and which allocate the the defined composition to respective clusters determined from time use survey data.
 
