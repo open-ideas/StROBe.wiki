@@ -30,7 +30,7 @@ which allow the definition of a random Household object if `["random"]` is given
 A **simulate function** is included in the Household class
 
 ```
-    def simulate(self):
+    Household.simulate()
 ```
 
 which is the main function. This function uses data from objects of the **Appliance class**, **Drawoff class** and the **StateSpace class** defined in [the description of data.py](https://github.com/rubenbaetens/ProclivityPy/wiki/data.py) for easily loading, writing and storing input data.
