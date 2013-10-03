@@ -1,4 +1,4 @@
-A **simulate** function is included in the Household class
+A **simulate()**-function is included in the Household class
 
 ```python
 Household.simulate()
