@@ -17,10 +17,12 @@ Two internal functions are declared for the Household class:
 
 ```python
     def __random__(self):
+        # which finally:
         return composition, appliances
 ```
 ```python
     def __allocate__(self, composition)
+        # which finally:
         return clusters
 ```
 which allow the definition of a random Household object if `["random"]` is given as composition, and which allocate the the defined composition to respective clusters determined from time use survey data.
@@ -41,6 +43,7 @@ An **occupancy** simulation is nested in the **simulate** function as
 
 ```python
 def __occupancy__(self):
+    # which finally:
     self.occ = [ ]
 ```
 
@@ -67,5 +70,4 @@ which defines `household.occ` as the typical weekprofile of the household member
         # Both the shape of the results as well as the length of shortest sequences are checked.
         return Boolean
 ```
-
 
