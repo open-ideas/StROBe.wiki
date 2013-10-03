@@ -25,15 +25,12 @@ Two internal functions are declared for the Household class:
 ```
 which allow the definition of a random Household object if `["random"]` is given as composition, and which allocate the the defined composition to respective clusters determined from time use survey data.
 
-A **simulate function** is included in the Household class
+##Simulation
+
+A **simulate** function is included in the Household class
 
 ```
-    Household.simulate()
+Household.simulate()
 ```
 
-which is the main function. This function uses data from objects of the **Appliance class**, **Drawoff class** and the **StateSpace class** defined in [the description of data.py](https://github.com/rubenbaetens/ProclivityPy/wiki/data.py) for easily loading, writing and storing input data.
-
-##Household simulation
-
-
-
+which is the main function. This function uses data from objects of the **Appliance** class, **Drawoff** class and the **StateSpace** class defined in [the description of data.py](https://github.com/rubenbaetens/ProclivityPy/wiki/data.py) for easily loading, writing and storing input data.
