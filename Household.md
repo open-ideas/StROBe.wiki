@@ -33,4 +33,15 @@ A **simulate** function is included in the Household class
 Household.simulate()
 ```
 
-which is the main function. This function uses data from objects of the **Appliance** class, **Drawoff** class and the **StateSpace** class defined in [the description of data.py](https://github.com/rubenbaetens/ProclivityPy/wiki/data.py) for easily loading, writing and storing input data.
+which is the main function. This function uses data from objects of the **Appliance** class, **Drawoff** class and the **StateSpace** class defined in [the description of data.py](https://github.com/rubenbaetens/ProclivityPy/wiki/data.py) for easily loading, writing and storing input data. The **simulate** function includes models for occupancy, appliance use, lighting loads, hot water tappings and space heating settings.
+
+**1. Nested occupancy simulation**
+
+```
+def __occupancy__(self):
+```
+
+
+
+
+
