@@ -39,3 +39,5 @@ which defines `household.occ` as the typical weekprofile of the household member
         # Both the shape of the results as well as the length of shortest sequences are checked.
         return Boolean
 ```
+
+which ...
